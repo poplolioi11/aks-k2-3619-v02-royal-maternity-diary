@@ -1,0 +1,71 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24422651",
+  "base_archive_sha256": "10607854f32aa5750f461d37e454f5797e329a7b91062a3b0c84f3ee441ae802",
+  "concept_doi": "10.5281/zenodo.24421896",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "009r11",
+      "json_path": "pages[8].surfaces[0].units[10].text",
+      "start": 15,
+      "end": 16,
+      "before": "涼",
+      "after": "凉",
+      "result_unit": "009r11",
+      "result_json_path": "pages[8].surfaces[0].units[10].text",
+      "result_start": 15,
+      "result_end": 16,
+      "candidate": "凉",
+      "decision": "採改",
+      "reason": "「京」左兩筆與下一字「冷」左旁相應，按所見錄「凉」。",
+      "source_image": "https://jsg.aks.ac.kr/jsgimg/data/images/2017/06/20/dzi/20170620052209405.xml",
+      "image_sha256": "6611d1c79ec31653a85d89a40e8051fa7ebe1c8ef03cb5c4f712c1c990c2ef0f",
+      "base_image_sha256": "0b3c4b8c0e2e8113a4ffb65c3b506741747845b51a5cfcb422157fcd9080e490",
+      "image_size": [
+        3213,
+        2492
+      ],
+      "bbox": [
+        1967,
+        335,
+        2067,
+        2237
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "012l03",
+      "json_path": "pages[11].surfaces[1].units[2].text",
+      "start": 9,
+      "end": 10,
+      "before": "武",
+      "after": "式",
+      "result_unit": "012l03",
+      "result_json_path": "pages[11].surfaces[1].units[2].text",
+      "result_start": 9,
+      "result_end": 10,
+      "candidate": "式",
+      "decision": "採改",
+      "reason": "「斗」下字斜鉤內見工形，未見止字的分豎，取「式」。",
+      "source_image": "https://jsg.aks.ac.kr/jsgimg/data/images/2017/06/20/dzi/20170620052303771.xml",
+      "image_sha256": "ea9e59918c319a8fafd2242110bcda0f01928c0f631445b254024da3c7bc1324",
+      "base_image_sha256": "01c6a2b6aa22eb2fe4e734d7c3ddd3efd75a5d7667aceb0a39c9ea662cbf4bf0",
+      "image_size": [
+        3211,
+        2489
+      ],
+      "bbox": [
+        1226,
+        326,
+        1323,
+        2239
+      ]
+    }
+  ],
+  "retained": []
+}
